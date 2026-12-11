@@ -99,7 +99,7 @@ matplotlib-inline @ file:///opt/miniconda3/conda-bld/matplotlib-inline_176277917
 mdit-py-plugins==0.6.1
 mdurl==0.1.2
 mistune @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_5be80wp982/croot/mistune_1741123981908/work
-mlflow==3.12.0
+mlflow==3.18.0
 mlflow-skinny==3.12.0
 mlflow-tracing==3.12.0
 mpmath==1.3.0
