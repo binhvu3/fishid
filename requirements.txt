@@ -91,7 +91,7 @@ kaggle==2.2.0
 kagglesdk==0.1.24
 kiwisolver @ file:///opt/miniconda3/conda-bld/kiwisolver_1764159426452/work
 limits==5.8.0
-Mako==1.3.12
+Mako==1.4.2
 markdown-it-py==4.2.0
 MarkupSafe @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_1f_uj4vxik/croot/markupsafe_1738584045311/work
 matplotlib==3.10.9
