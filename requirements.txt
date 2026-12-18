@@ -103,7 +103,7 @@ mlflow==3.12.0
 mlflow-skinny==3.12.0
 mlflow-tracing==3.12.0
 mpmath==1.3.0
-multidict==6.7.1
+multidict==6.9.1
 nbclient @ file:///Users/ec2-user/croot/nbclient_1771577055159/work
 nbconvert @ file:///Users/ec2-user/croot/nbconvert-meta_1772121292034/work
 nbformat @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_2cv_qoc1gw/croot/nbformat_1728049423516/work
