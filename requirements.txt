@@ -176,7 +176,7 @@ terminado @ file:///Users/ec2-user/croot/terminado_1769591692049/work
 text-unidecode==1.3
 threadpoolctl @ file:///opt/miniconda3/conda-bld/threadpoolctl_1764361580622/work
 tinycss2 @ file:///opt/miniconda3/conda-bld/tinycss2_1764948936749/work
-torch==2.12.0
+torch==2.13.0
 torchvision==0.27.0
 tornado @ file:///Users/ec2-user/croot/tornado_1774303634539/work
 tqdm==4.67.3
