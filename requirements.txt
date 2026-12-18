@@ -28,7 +28,7 @@ click==8.4.1
 cloudpickle==3.1.2
 comm @ file:///opt/miniconda3/conda-bld/comm_1763119153703/work
 contourpy @ file:///opt/miniconda3/conda-bld/contourpy_1763643921048/work
-cryptography==46.0.7
+cryptography==50.0.0
 cycler @ file:///Users/ec2-user/croot/cycler_1766067937020/work
 dashing==0.1.0
 databricks-sdk==0.112.0
